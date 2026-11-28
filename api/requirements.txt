@@ -1,0 +1,9 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+pymongo==4.10.1
+emoji==2.14.0
+transformers==4.46.3
+sentencepiece==0.2.0
+protobuf==5.29.1
+# torch (CPU) est installé séparément dans le Dockerfile pour réduire la taille de l'image

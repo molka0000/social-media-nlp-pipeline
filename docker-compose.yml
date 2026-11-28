@@ -1,0 +1,78 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build: ./api
+    container_name: nlp-api
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      MONGO_URI: mongodb://mongo:27017
+      MONGO_DB: ${MONGO_DB:-depression_analysis}
+      SENTIMENT_MODEL: ${SENTIMENT_MODEL:-cardiffnlp/twitter-roberta-base-sentiment-latest}
+      THEME_MODEL: ${THEME_MODEL:-facebook/bart-large-mnli}
+      THEME_THRESHOLD: ${THEME_THRESHOLD:-0.5}
+    volumes:
+      - hf_models:/models          # cache des modèles : téléchargés une seule fois
+    depends_on:
+      mongo:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,json,sys; d=json.load(urllib.request.urlopen('http://localhost:8000/health')); sys.exit(0 if d['models_loaded'] else 1)"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+      start_period: 600s           # 1er démarrage : téléchargement des modèles (~2 Go)
+
+  scraper:
+    build: ./scraper
+    container_name: scraper
+    environment:
+      API_URL: http://api:8000
+      MONGO_URI: mongodb://mongo:27017
+      MONGO_DB: ${MONGO_DB:-depression_analysis}
+      SCRAPE_QUERY: ${SCRAPE_QUERY:-#Depression}
+      SCRAPE_LIMIT: ${SCRAPE_LIMIT:-100}
+      SCRAPER_SOURCES: ${SCRAPER_SOURCES:-twitter,facebook,sample}
+      SCRAPE_INTERVAL_SECONDS: ${SCRAPE_INTERVAL_SECONDS:-0}
+      AUTHOR_HASH_SALT: ${AUTHOR_HASH_SALT:-change-me}
+      TWITTER_BEARER_TOKEN: ${TWITTER_BEARER_TOKEN:-}
+      TWITTER_LANG: ${TWITTER_LANG:-en}
+      X_USERNAME: ${X_USERNAME:-}
+      X_EMAIL: ${X_EMAIL:-}
+      X_PASSWORD: ${X_PASSWORD:-}
+      FACEBOOK_ACCESS_TOKEN: ${FACEBOOK_ACCESS_TOKEN:-}
+      FACEBOOK_PAGE_IDS: ${FACEBOOK_PAGE_IDS:-}
+    depends_on:
+      api:
+        condition: service_healthy
+
+  mongo-express:                   # interface web pour visualiser la base (démo)
+    image: mongo-express:latest
+    container_name: mongo-express
+    restart: unless-stopped
+    ports:
+      - "8081:8081"
+    environment:
+      ME_CONFIG_MONGODB_URL: mongodb://mongo:27017/
+      ME_CONFIG_BASICAUTH: "false"
+    depends_on:
+      mongo:
+        condition: service_healthy
+
+volumes:
+  mongo_data:
+  hf_models:

@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "source": "twitter",
+    "author": "user7",
+    "lang": "en",
+    "created_at": "2026-11-02T03:15:00+00:00",
+    "likes": 13,
+    "shares": 5,
+    "text": "Another night staring at the ceiling, can't sleep again 😞 #Depression #insomnia"
+  },
+  {
+    "id": 2,
+    "source": "twitter",
+    "author": "user1",
+    "lang": "en",
+    "created_at": "2026-11-03T06:15:00+00:00",
+    "likes": 26,
+    "shares": 10,
+    "text": "Nobody texts me anymore. I feel so alone in this city 💔 #Depression #lonely"
+  },
+  {
+    "id": 3,
+    "source": "twitter",
+    "author": "user8",
+    "lang": "en",
+    "created_at": "2026-11-04T09:15:00+00:00",
+    "likes": 39,
+    "shares": 15,
+    "text": "Started therapy 3 weeks ago and honestly it's helping. Small steps 🌱 #Depression #MentalHealth https://example.org/blog"
+  },
+  {
+    "id": 4,
+    "source": "twitter",
+    "author": "user2",
+    "lang": "en",
+    "created_at": "2026-11-05T12:15:00+00:00",
+    "likes": 52,
+    "shares": 0,
+    "text": "@sarah_k thank you for checking on me today, it meant a lot ❤️ #Depression"
+  },
+  {
+    "id": 5,
+    "source": "twitter",
+    "author": "user9",
+    "lang": "en",
+    "created_at": "2026-11-06T15:15:00+00:00",
+    "likes": 65,
+    "shares": 5,
+    "text": "No energy to get out of bed, lost interest in everything I used to love #Depression"
+  },
+  {
+    "id": 6,
+    "source": "twitter",
+    "author": "user3",
+    "lang": "en",
+    "created_at": "2026-11-07T18:15:00+00:00",
+    "likes": 78,
+    "shares": 10,
+    "text": "Reminder: depression is an illness, not weakness. Let's end the stigma #Depression #MentalHealthAwareness"
+  },
+  {
+    "id": 7,
+    "source": "twitter",
+    "author": "user10",
+    "lang": "en",
+    "created_at": "2026-11-08T21:15:00+00:00",
+    "likes": 1,
+    "shares": 15,
+    "text": "My doctor changed my meds, first week side effects are rough 😩 #Depression #antidepressants"
+  },
+  {
+    "id": 8,
+    "source": "twitter",
+    "author": "user4",
+    "lang": "en",
+    "created_at": "2026-11-09T00:15:00+00:00",
+    "likes": 14,
+    "shares": 0,
+    "text": "Exams + job applications + family pressure = burnout. I can't keep up #Depression #StudentLife"
+  },
+  {
+    "id": 9,
+    "source": "twitter",
+    "author": "user11",
+    "lang": "en",
+    "created_at": "2026-11-10T03:15:00+00:00",
+    "likes": 27,
+    "shares": 5,
+    "text": "If you're struggling, please talk to someone. You are not alone 🤝 Helplines: https://findahelpline.com #Depression"
+  },
+  {
+    "id": 10,
+    "source": "twitter",
+    "author": "user5",
+    "lang": "en",
+    "created_at": "2026-11-11T06:15:00+00:00",
+    "likes": 40,
+    "shares": 10,
+    "text": "Feeling a little better today ☀️ went for a walk for the first time in weeks #Depression #recovery"
+  },
+  {
+    "id": 11,
+    "source": "twitter",
+    "author": "user12",
+    "lang": "en",
+    "created_at": "2026-11-12T09:15:00+00:00",
+    "likes": 53,
+    "shares": 15,
+    "text": "RT @mhcharity: Webinar on Thursday about recognising the signs of #Depression in teens https://example.org/webinar"
+  },
+  {
+    "id": 12,
+    "source": "twitter",
+    "author": "user6",
+    "lang": "en",
+    "created_at": "2026-11-13T12:15:00+00:00",
+    "likes": 66,
+    "shares": 0,
+    "text": "Everyone keeps saying 'just be positive' 🙄 it doesn't work like that #Depression"
+  },
+  {
+    "id": 13,
+    "source": "twitter",
+    "author": "user0",
+    "lang": "en",
+    "created_at": "2026-11-14T15:15:00+00:00",
+    "likes": 79,
+    "shares": 5,
+    "text": "Broke up last month and I still cry every night 😭😭 #Depression #heartbreak"
+  },
+  {
+    "id": 14,
+    "source": "twitter",
+    "author": "user7",
+    "lang": "en",
+    "created_at": "2026-11-15T18:15:00+00:00",
+    "likes": 2,
+    "shares": 10,
+    "text": "Some days I don't want to be here anymore. I don't know who to talk to #Depression"
+  },
+  {
+    "id": 15,
+    "source": "twitter",
+    "author": "user1",
+    "lang": "en",
+    "created_at": "2026-11-16T21:15:00+00:00",
+    "likes": 15,
+    "shares": 15,
+    "text": "Panic attack at work again, had to hide in the bathroom #Depression #anxiety"
+  },
+  {
+    "id": 16,
+    "source": "twitter",
+    "author": "user8",
+    "lang": "en",
+    "created_at": "2026-11-17T00:15:00+00:00",
+    "likes": 28,
+    "shares": 0,
+    "text": "Joined an online support group and people actually get it. Grateful 🙏 #Depression #support"
+  },
+  {
+    "id": 17,
+    "source": "twitter",
+    "author": "user2",
+    "lang": "en",
+    "created_at": "2026-11-18T03:15:00+00:00",
+    "likes": 41,
+    "shares": 5,
+    "text": "1 year without a depressive episode today 🎉 Keep going, it gets better #Depression #recovery"
+  },
+  {
+    "id": 18,
+    "source": "twitter",
+    "author": "user9",
+    "lang": "en",
+    "created_at": "2026-11-19T06:15:00+00:00",
+    "likes": 54,
+    "shares": 10,
+    "text": "New article: how sleep affects mood disorders https://example.org/sleep-mood #Depression #health"
+  },
+  {
+    "id": 19,
+    "source": "facebook",
+    "author": "user3",
+    "lang": "en",
+    "created_at": "2026-11-20T09:15:00+00:00",
+    "likes": 67,
+    "shares": 15,
+    "text": "Our association organises a free listening session every Saturday for anyone going through a hard time. Message us 💬 #Depression #SoutienPsychologique"
+  },
+  {
+    "id": 20,
+    "source": "facebook",
+    "author": "user10",
+    "lang": "fr",
+    "created_at": "2026-11-21T12:15:00+00:00",
+    "likes": 80,
+    "shares": 0,
+    "text": "Je me sens vide depuis des mois, rien ne me fait plaisir 😔 #Depression"
+  },
+  {
+    "id": 21,
+    "source": "facebook",
+    "author": "user4",
+    "lang": "en",
+    "created_at": "2026-11-22T15:15:00+00:00",
+    "likes": 3,
+    "shares": 5,
+    "text": "Talking with my mom about how I feel was the hardest and best thing I did this year #Depression #family"
+  },
+  {
+    "id": 22,
+    "source": "facebook",
+    "author": "user11",
+    "lang": "en",
+    "created_at": "2026-11-23T18:15:00+00:00",
+    "likes": 16,
+    "shares": 10,
+    "text": "Can't focus at work, everything feels heavy and pointless #Depression #burnout"
+  },
+  {
+    "id": 23,
+    "source": "twitter",
+    "author": "user5",
+    "lang": "en",
+    "created_at": "2026-11-24T21:15:00+00:00",
+    "likes": 29,
+    "shares": 15,
+    "text": "Isolated at home for days, haven't spoken to anyone since Monday #Depression #isolation"
+  },
+  {
+    "id": 24,
+    "source": "twitter",
+    "author": "user12",
+    "lang": "en",
+    "created_at": "2026-11-25T00:15:00+00:00",
+    "likes": 42,
+    "shares": 0,
+    "text": "My psychiatrist and I finally found a treatment plan that works for me #Depression #MentalHealthMatters"
+  },
+  {
+    "id": 25,
+    "source": "twitter",
+    "author": "user6",
+    "lang": "en",
+    "created_at": "2026-11-26T03:15:00+00:00",
+    "likes": 55,
+    "shares": 5,
+    "text": "Exhausted all the time, headaches, no appetite. Is this depression? @drhealth #Depression"
+  },
+  {
+    "id": 26,
+    "source": "twitter",
+    "author": "user0",
+    "lang": "en",
+    "created_at": "2026-11-01T06:15:00+00:00",
+    "likes": 68,
+    "shares": 10,
+    "text": "Shoutout to everyone fighting silently. Proud of you 💪 #Depression #MentalHealthAwareness"
+  },
+  {
+    "id": 27,
+    "source": "twitter",
+    "author": "user7",
+    "lang": "en",
+    "created_at": "2026-11-02T09:15:00+00:00",
+    "likes": 81,
+    "shares": 15,
+    "text": "Just watched a great documentary on mental health in the workplace #Depression https://example.org/doc"
+  },
+  {
+    "id": 28,
+    "source": "twitter",
+    "author": "user1",
+    "lang": "en",
+    "created_at": "2026-11-03T12:15:00+00:00",
+    "likes": 4,
+    "shares": 0,
+    "text": "I miss who I was before all this 😞 #Depression"
+  },
+  {
+    "id": 29,
+    "source": "twitter",
+    "author": "user8",
+    "lang": "en",
+    "created_at": "2026-11-04T15:15:00+00:00",
+    "likes": 17,
+    "shares": 5,
+    "text": "Cooking dinner tonight was a victory. Celebrate small wins 🍲 #Depression #SelfCare"
+  },
+  {
+    "id": 30,
+    "source": "twitter",
+    "author": "user2",
+    "lang": "en",
+    "created_at": "2026-11-05T18:15:00+00:00",
+    "likes": 30,
+    "shares": 10,
+    "text": "This post has nothing to do with the topic, buy my crypto course 🚀🚀 #Depression #crypto"
+  }
+]

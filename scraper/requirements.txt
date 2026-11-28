@@ -1,0 +1,4 @@
+requests==2.32.3
+pymongo==4.10.1
+tweepy==4.14.0
+twikit==2.3.3
